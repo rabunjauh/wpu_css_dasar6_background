@@ -1,0 +1,23 @@
+/* background-position - mengatur posisi gambar pada background */
+
+body {
+  /*  
+  background-color - mengatur warna pada background 
+  */
+  background-color: white;
+
+  /*
+  background-image - mengatur gambar yang akan digunakan pada background
+  */
+  /*   background-image: url(https://www.toptal.com/designers/subtlepatterns/uploads/paisley.png); */
+  background-image: url(https://png.pngtree.com/png-clipart/20201209/original/pngtree-horizontal-transparent-vertical-gradients-png-image_5659182.jpg);
+
+  /* 
+  background-repeat - mengatur jenis pengulangan gambar pada background 
+  value:
+  repeat-x - gambar diulang dari kiri ke kanan
+  
+  
+  */
+  /*   background-repeat: repeat-x; */
+}
