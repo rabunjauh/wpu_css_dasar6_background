@@ -19,5 +19,27 @@ body {
   
   
   */
-  /*   background-repeat: repeat-x; */
+  /* background-repeat: repeat-x; */
+  /* background-repeat: repeat-y; */
+  /* background-repeat: no-repeat; */
+  /* background-position posisi terhadap sumbu y = top/center/bottom  */
+  /* background-position posisi terhadap sumbu x = left/center/right  */
+  /* 
+      top left
+      top center
+      top right
+      center left
+      center center
+      center right
+      bottom left
+      bottom center
+      bottom right
+      x% y%
+      x-pos y-pos
+
+
+      untuk position bottom akan menyesuaikan isi content
+      shorthand = background: color url() position repeat (urutan bisa ditukar tukar)
+      background: lightgreen url(bg.png) top left no-repeat;
+      */
 }
